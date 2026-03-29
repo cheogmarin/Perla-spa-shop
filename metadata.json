@@ -1,0 +1,5 @@
+{
+  "name": "Clínica Veterinaria Perla Spa & Shop",
+  "description": "Centro hospitalario de alta complejidad y spa de lujo para mascotas en Lechería, Anzoátegui. Atención 24 horas.",
+  "requestFramePermissions": ["geolocation"]
+}
