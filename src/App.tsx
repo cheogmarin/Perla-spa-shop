@@ -377,7 +377,7 @@ const ReputationSystem = () => {
                   </p>
                 </div>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Clínica+Veterinaria+Perla+Spa+%26+Shop+Lechería"
+                  href="https://search.google.com/local/writereview?placeid=ChIJbcS2NGZzLYwRhFQCRYlEz54"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-brand-green text-white px-8 py-4 rounded-full font-bold hover:bg-opacity-90 transition-all shadow-lg hover:shadow-brand-green/20"
